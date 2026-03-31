@@ -1,0 +1,148 @@
+/* Em responsive.css, substitua: */
+
+/* Tablet landscape */
+@media (max-width: 1024px) {
+  .container header h2 {
+    font-size: var(--font-xl);
+  }
+  
+  /* Mude de .repositories ul para .repositories */
+  .repositories {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablet portrait */
+@media (max-width: 768px) {
+  .container { 
+    padding: var(--spacing-lg); 
+  }
+  
+  .container header #input-search,
+  .container header #btn-search {
+    max-width: 100%;
+  }
+  
+  /* Mude de .repositories ul para .repositories */
+  .repositories { 
+    grid-template-columns: 1fr; 
+  }
+  
+  /* Mude de .container .profile-data .info para .profile-card */
+  .container .profile-card { 
+    flex-direction: column; 
+    text-align: center;
+  }
+  
+  /* Mude de .container .profile-data .counters para .profile-counters */
+  .container .profile-counters { 
+    gap: var(--spacing-xl); 
+  }
+  
+  .container header h2 {
+    font-size: var(--font-lg);
+  }
+}
+
+/* Mobile grande */
+@media (max-width: 640px) {
+  .devicon-github-original {
+    font-size: var(--font-2xl);
+  }
+  
+  /* Mude de .container .profile-data .counters span para .profile-counters span */
+  .container .profile-counters span {
+    font-size: var(--font-xl);
+  }
+  
+  /* Mude de .container .profile-data .counters h4 para .profile-counters h4 */
+  .container .profile-counters h4 {
+    font-size: 0.7rem;
+  }
+}
+
+/* Mobile médio */
+@media (max-width: 425px) {
+  main { 
+    padding: var(--spacing-xl) var(--spacing-xs); 
+  }
+  
+  .container { 
+    padding: var(--spacing-md); 
+  }
+  
+  /* Mude de .container .profile-data .info img para .profile-avatar */
+  .container .profile-avatar {
+    width: 8rem;
+    height: 8rem;
+  }
+  
+  /* Mude de .container .profile-data .info h1 para .profile-info h2 */
+  .container .profile-info h2 {
+    font-size: var(--font-lg);
+  }
+  
+  /* Mude de .container .profile-data .info .data para .profile-info */
+  .container .profile-info {
+    padding: var(--spacing-md) 0;
+    min-width: 100%;
+    text-align: center;
+    align-items: center;
+  }
+  
+  /* Mude de .container .profile-data .counters para .profile-counters */
+  .container .profile-counters { 
+    gap: var(--spacing-lg); 
+  }
+  
+  /* Mude de .repositories ul li a h4 para .repository-card h3 */
+  .repository-card h3 {
+    font-size: var(--font-xs);
+  }
+  
+  /* Mude de .repositories ul li a i para ajustar conforme necessário */
+  .repository-card i {
+    font-size: 0.65rem;
+  }
+}
+
+/* Mobile pequeno */
+@media (max-width: 375px) {
+  .container header h2 {
+    font-size: var(--font-md);
+  }
+  
+  /* Mude de .container .profile-data .info img para .profile-avatar */
+  .container .profile-avatar {
+    width: 7rem;
+    height: 7rem;
+  }
+  
+  /* Mude de .container .profile-data .counters para .profile-counters */
+  .container .profile-counters {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+}
+
+/* Mobile extra pequeno */
+@media (max-width: 320px) {
+  main {
+    padding: var(--spacing-lg) var(--spacing-xs);
+  }
+  
+  .container {
+    padding: var(--spacing-sm);
+  }
+  
+  /* Mude de .container .profile-data .info img para .profile-avatar */
+  .container .profile-avatar {
+    width: 6rem;
+    height: 6rem;
+  }
+  
+  .container header #btn-search {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    font-size: var(--font-xs);
+  }
+}
